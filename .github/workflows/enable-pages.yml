@@ -2,7 +2,6 @@ name: Enable GitHub Pages
 on: workflow_dispatch
 permissions:
   pages: write
-  administration: write
 jobs:
   enable:
     runs-on: ubuntu-24.04
