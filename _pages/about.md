@@ -31,8 +31,6 @@ I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group, Hong Ko
 
 ## Research Experience
 
-- **Graduate Researcher**, HKUST NLP Group, 2024 – Present
-  - Supervisor: Professor Junxian He
 - **Research Intern**, MINIMAX, February 2025 – Present
 - **Research Intern**, Tencent WXG, June 2024 – September 2024
   - Advisor: Zifei Shan
