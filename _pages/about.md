@@ -25,6 +25,8 @@ I am **Junteng Liu**, a first-year Ph.D. candidate at the HKUST NLP Group, Hong 
 
 ## Research Experience
 
+- **Graduate Researcher**, HKUST NLP Group, 2024 – Present
+  - Supervisor: Professor Junxian He
 - **Research Intern**, MINIMAX, February 2025 – Present
 - **Research Intern**, Tencent WXG, June 2024 – September 2024
   - Advisor: Zifei Shan
@@ -53,7 +55,7 @@ I am **Junteng Liu**, a first-year Ph.D. candidate at the HKUST NLP Group, Hong 
 - Vision-Language Models (VLM)
 - LLM Truthfulness and Interpretability
 
-## Contact
+## Contact Information
 
 - **Email:** [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - **GitHub:** [Vicent0205](https://github.com/Vicent0205)
